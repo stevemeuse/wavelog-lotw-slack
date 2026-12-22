@@ -1,0 +1,8 @@
+# Holds the private Slack webhook URL
+config
+# Script state
+seen.json
+seen.tmp
+*.swp
+*.bak
+__pycache__/
